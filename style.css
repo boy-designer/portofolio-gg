@@ -1,0 +1,168 @@
+body{
+    font-family: sans-serif;
+}
+
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+
+.hero {
+    display: flex;
+    gap: 30px;
+    padding: 10px 100px;
+    border-bottom: 5px solid gray;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.hero-img img{
+    border-radius: 100%;
+    height: 300px;
+    width: 300px;
+    object-fit: cover;
+}
+
+.hero-desc h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 70px;
+    margin: 0px;
+}
+
+.hero-desc button{
+    border-radius: 10px;
+    background-color: rgb(95, 93, 93);
+    font-family: sans-serif;
+    height: 40px;
+    width: 150px;
+}
+
+.hero-desc a{
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ .end{
+    display: flex;
+    gap: 30px;
+    
+ }
+
+ .skill{
+    padding: 100px;
+    width: 50%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: gray;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px 2px black;
+ }
+
+.skill h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+ .pengalaman{
+    padding: 100px;
+    width: 50%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: gray;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px 2px black;
+ }
+
+ .pengalaman h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+ .footer{
+    text-align: center;
+    background-color: gray;
+    padding: 10px;
+    margin: 20px 5px;
+ }
+
+.school-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 20px;
+}
+
+.school-card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 300px;
+            text-align: center;
+            padding: 20px;
+            transition: transform 0.2s ease;
+            border: 5px solid transparent; /* Default */
+}
+
+.school-card:hover {
+            transform: translateY(-5px);
+}
+
+.school-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 15px;
+}
+
+.school-card h3 {
+            margin-bottom: 10px;
+}
+
+.sd {
+            border-color: red;
+            background-color: red;
+            box-shadow: 3px 3px 3px 3px black;
+}
+
+.smp {
+            border-color: blue;
+            background-color: blue;
+            box-shadow: 3px 3px 3px 3px black;
+}
+
+.smk {
+            border-color: gray;
+            background-color: gray;
+            box-shadow: 3px 3px 3px 3px black;
+}
+
+ /* Untuk layar kecil (HP) */
+@media (max-width: 600px) {
+}
+
+@media (max-width: 600px) {
+  .hero {
+    flex-direction: column;
+    padding: 10px 20px;
+    align-items: center;
+  }}
+
+@media (max-width: 600px) {
+  .school-container {
+    flex-direction: column;
+    padding: 10px 20px;
+    align-items: center;
+  }}
+
+@media (max-width: 600px) {
+  .end {
+    flex-direction: column;
+    padding: 10px 20px;
+    align-items: center;
+  }}
